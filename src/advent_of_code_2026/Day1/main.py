@@ -17,11 +17,9 @@ class ElementTuple(NamedTuple):
 
 
 biggest_element_list: list[ElementTuple] = []
-print(input_content)
 while len(input_content) > 0:
     element = input_content[0]
     input_slice = list(itertools.takewhile(lambda x, e=element: x == e, input_content))
-    print(input_slice)
 
     bisect.insort(
         biggest_element_list,
