@@ -22,6 +22,8 @@ Once installed you can simply launch:
 
 ```sh
 uv sync
+
+source .venv/bin/activate
 ```
 
 ## Day run
